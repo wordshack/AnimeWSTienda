@@ -1,8 +1,8 @@
 {
-   "release":"3.18.30",
-   "beta":"3.18.30",
-   "time_release":1780569529,
-   "time_beta":1780569529,
+   "release":"4.0.0",
+   "beta":"4.0.0",
+   "time_release":1796087990,
+   "time_beta":1796087990,
    "route_release":"3.18.30/AnimeWSTVv3.18.30",
-   "important":true
+   "important":false
 }
